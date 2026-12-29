@@ -9,17 +9,17 @@ Constructive lower bounds, exact LP relaxation upper bounds (HiGHS), and indepen
 
 ## 1. Non-Binary 2- & 3-Deletion-Correcting Codes $D_q(n, t_{\text{del}})$
 
-| Code | Alphabet ($q$) | Length ($n$) | Deletions ($t$) | Verified Lower Bound | HiGHS LP Upper Bound | Notes |
-| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| $D_4(6, t=2)$ | 4 (DNA) | 6 | 2 | **27** | 33 (`33.33`) | Beats `>= 20` baseline cited in literature (+35%) |
-| $D_4(7, t=2)$ | 4 (DNA) | 7 | 2 | **59** | 87 (`87.65`) | 16,384-node conflict graph |
-| $D_4(8, t=2)$ | 4 (DNA) | 8 | 2 | **129** | — | 65,536-word L1-cache subsequence ILS |
-| $D_4(9, t=2)$ | 4 (DNA) | 9 | 2 | **335** | — | 262,144-word L1-cache subsequence ILS |
-| $D_4(8, t=3)$ | 4 (DNA) | 8 | 3 | **25** | — | 3-deletion DNA codebook |
-| $D_4(9, t=3)$ | 4 (DNA) | 9 | 3 | **47** | — | 3-deletion DNA codebook |
-| $D_3(8, t=2)$ | 3 (Ternary) | 8 | 2 | **38** | 57 (`57.12`) | 6,561-node conflict graph |
-| $D_3(9, t=2)$ | 3 (Ternary) | 9 | 2 | **75** | — | 19,683-node conflict graph |
-| $D_3(10, t=3)$ | 3 (Ternary) | 10 | 3 | **28** | — | 3-deletion ternary codebook |
+| Code | Alphabet ($q$) | Length ($n$) | Deletions ($t$) | Helberg Max Coset | Verified Lower Bound | HiGHS LP Upper Bound | Notes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| $D_4(6, t=2)$ | 4 (DNA) | 6 | 2 | 4 (`M=3337`) | **27** (`6.75x`) | 33 (`33.33`) | Beats `>= 20` literature & Helberg (`+23`) |
+| $D_4(7, t=2)$ | 4 (DNA) | 7 | 2 | 5 (`M=12652`) | **59** (`11.8x`) | 87 (`87.65`) | Beats Helberg (`+54`) |
+| $D_4(8, t=2)$ | 4 (DNA) | 8 | 2 | 6 (`M=47968`) | **129** (`21.5x`) | — | Beats Helberg (`+123`) |
+| $D_4(9, t=2)$ | 4 (DNA) | 9 | 2 | 8 (`M=181861`) | **335** (`41.88x`) | — | Beats Helberg (`+327`) |
+| $D_4(8, t=3)$ | 4 (DNA) | 8 | 3 | 4 (`M=61705`) | **25** (`6.25x`) | — | Beats Helberg (`+21`) |
+| $D_4(9, t=3)$ | 4 (DNA) | 9 | 3 | 4 (`M=243820`) | **47** (`11.75x`) | — | Beats Helberg (`+43`) |
+| $D_3(8, t=2)$ | 3 (Ternary) | 8 | 2 | 5 (`M=3861`) | **38** (`7.6x`) | 57 (`57.12`) | Beats Helberg (`+33`) |
+| $D_3(9, t=2)$ | 3 (Ternary) | 9 | 2 | 7 (`M=10549`) | **75** (`10.71x`) | — | Beats Helberg (`+68`) |
+| $D_3(10, t=3)$ | 3 (Ternary) | 10 | 3 | 4 (`M=49059`) | **28** (`7.0x`) | — | Beats Helberg (`+24`) |
 
 *(Note: A `137`-word codebook for $D_3(10, t=2)$ is also included in `data/discoveries.json` for completeness, though the author's earlier repository `d3-10-5-195` already establishes `195`.)*
 
