@@ -11,7 +11,7 @@ Constructive lower bounds, exact LP relaxation upper bounds (HiGHS), and indepen
 
 | Code | Alphabet ($q$) | Length ($n$) | Deletions ($t$) | Helberg Max Coset | Verified Lower Bound | HiGHS LP Upper Bound | Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| $D_4(6, t=2)$ | 4 (DNA) | 6 | 2 | 4 (`M=3337`) | **27** (`6.75x`) | 33 (`33.33`) | Beats `>= 20` literature & Helberg (`+23`) |
+| $D_4(6, t=2)$ | 4 (DNA) | 6 | 2 | 4 (`M=3337`) | **28** (`7.0x`) | 33 (`33.33`) | Beats `>= 20` literature (+40%) & Helberg (`+24`) |
 | $D_4(7, t=2)$ | 4 (DNA) | 7 | 2 | 5 (`M=12652`) | **59** (`11.8x`) | 87 (`87.65`) | Beats Helberg (`+54`) |
 | $D_4(8, t=2)$ | 4 (DNA) | 8 | 2 | 6 (`M=47968`) | **129** (`21.5x`) | — | Beats Helberg (`+123`) |
 | $D_4(9, t=2)$ | 4 (DNA) | 9 | 2 | 8 (`M=181861`) | **335** (`41.88x`) | — | Beats Helberg (`+327`) |
