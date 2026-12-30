@@ -1,0 +1,32 @@
+{
+  "title": "Non-Binary DNA/Ternary Deletion Codes and Extremal Turan Graph Extensions",
+  "author": "Md Mushfiqur Rahim",
+  "affiliation": "Govt. Azizul Haque College, Bogura",
+  "license": "CC BY 4.0",
+  "date": "2026-12-30",
+  "repository": "https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds",
+  "new_discoveries_2026_12_30": {
+    "deletion_codes": [
+      {"name": "D_4(10, t=2)", "size": 880, "helberg": 9, "ratio": 97.78, "file": "data/dna_del_batch_new.json"},
+      {"name": "D_3(10, t=2)", "size": 137, "helberg": 8, "ratio": 17.12, "file": "data/dna_del_batch_new.json"},
+      {"name": "D_3(11, t=3)", "size": 46, "helberg": 5, "ratio": 9.2, "file": "data/dna_del_batch_new.json"},
+      {"name": "D_3(11, t=2)", "size": 287, "helberg": 10, "ratio": 28.7, "file": "data/dna_del_batch2.json"},
+      {"name": "D_3(12, t=3)", "size": 79, "helberg": 7, "ratio": 11.29, "file": "data/dna_del_batch2.json"},
+      {"name": "D_4(10, t=4)", "size": 24, "helberg": 4, "ratio": 6.0, "file": "data/dna_del_batch2.json"}
+    ],
+    "girth5_A006856_ext": [
+      {"n": 56, "edges": 193},
+      {"n": 57, "edges": 196},
+      {"n": 58, "edges": 200},
+      {"n": 59, "edges": 207},
+      {"n": 60, "edges": 212}
+    ],
+    "c6_free_A402872_ext": [
+      {"n": 46, "edges": 123},
+      {"n": 47, "edges": 126},
+      {"n": 48, "edges": 129},
+      {"n": 49, "edges": 132},
+      {"n": 50, "edges": 134}
+    ]
+  }
+}

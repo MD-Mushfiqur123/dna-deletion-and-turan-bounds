@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these verified combinatorial witnesses or bounds, please cite this dataset."
+title: "Non-Binary DNA/Ternary Deletion Codes and Extremal Turan Graph Extensions (Girth >= 5 & C6-Free)"
+authors:
+  - family-names: "Rahim"
+    given-names: "Md Mushfiqur"
+    affiliation: "Govt. Azizul Haque College, Bogura"
+date-released: "2026-12-30"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds"
+keywords:
+  - "deletion-correcting codes"
+  - "DNA storage codes"
+  - "Turan numbers"
+  - "C6-free graphs"
+  - "girth 5 graphs"
+  - "OEIS A402872"
+  - "OEIS A006856"
